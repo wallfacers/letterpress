@@ -1,0 +1,21 @@
+{
+  "name": "letterpress",
+  "owner": {
+    "name": "wallfacers"
+  },
+  "metadata": {
+    "description": "Produce self-contained HTML artifacts with a warm, print-inspired design system — spatial layouts, interactive components, and 20 reusable patterns for code reviews, diagrams, presentations, and reports.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "letterpress",
+      "description": "Self-contained HTML artifact skill with a complete design system and 20 patterns. Turns markdown walls into spatial, interactive documents.",
+      "source": "./",
+      "strict": false,
+      "skills": [
+        "./skills/letterpress"
+      ]
+    }
+  ]
+}
