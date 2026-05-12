@@ -344,42 +344,42 @@ details .body { padding: 0 16px 16px; }
 All twenty patterns, their use cases, and implementation details are documented in `references/patterns-catalog.md`. Here is the quick-reference:
 
 ### Exploration & Planning
-1. **Code approaches comparison** — Side-by-side solutions with trade-offs called out inline
-2. **Visual design directions** — Layout/palette options rendered live for reaction
-3. **Implementation plan** — Timeline, data-flow diagram, inline mockups, risk table
+1. **Code approaches comparison** — Side-by-side solutions with trade-offs called out inline. Deep-dive: `references/exploration-code-approaches.md`
+2. **Visual design directions** — Archetypal variants (minimal / illustrated / playful / instructional) rendered live on a light+dark toggleable stage, each with a rationale. Deep-dive: `references/exploration-visual-designs.md`
+3. **Implementation plan** — Timeline, data-flow diagram, inline mockups, risk table. Deep-dive: `references/implementation-plan.md`
 
 ### Code Review & Understanding
-4. **Annotated pull request** — Diff with margin notes, severity tags, jump links
-5. **PR writeup for reviewers** — Motivation, before/after, file-by-file tour with the *why*
-6. **Module map** — Boxes and arrows, hot path highlighted, entry points listed
+4. **Annotated pull request** — Diff with margin notes, severity tags, jump links. Deep-dive: `references/code-review-pr.md`
+5. **PR writeup for reviewers** — Motivation, before/after, file-by-file tour with the *why*. Deep-dive: `references/pr-writeup.md`
+6. **Module map** — Boxes and arrows, hot path highlighted, entry points listed. Deep-dive: `references/code-understanding.md`
 
 ### Design
-7. **Living design system** — Tokens as copyable swatches (colors, type scale, spacing)
-8. **Component variants** — Every size/state/intent on a single contact sheet
+7. **Living design system** — Tokens as copyable swatches (colors, type scale, spacing). Deep-dive: `references/design-system.md`
+8. **Component variants** — Every size/state/intent on a single contact sheet. Deep-dive: `references/component-variants.md`
 
 ### Prototyping
-9. **Animation sandbox** — Transition in isolation with sliders for duration/easing
-10. **Clickable flow** — Screens linked together at fidelity needed to feel the interaction
+9. **Animation sandbox** — Transition in isolation with sliders for duration/easing. Deep-dive: `references/prototype-animation.md`
+10. **Clickable flow** — Screens linked together at fidelity needed to feel the interaction. Deep-dive: `references/prototype-interaction.md`
 
 ### Illustrations & Diagrams
-11. **SVG figure sheet** — Diagrams drawn inline, tweakable, copyable individually
-12. **Annotated flowchart** — Clickable steps revealing details, timings, failure paths
+11. **SVG figure sheet** — Diagrams drawn inline, tweakable, copyable individually. Deep-dive: `references/svg-illustrations.md`
+12. **Annotated flowchart** — Clickable steps revealing details, timings, failure paths. Deep-dive: `references/flowchart-diagram.md`
 
 ### Decks
-13. **Arrow-key slide deck** — `<section>` tags + ~20 lines of JS, navigable in meetings
+13. **Arrow-key slide deck** — `<section>` tags + ~20 lines of JS, navigable in meetings. Deep-dive: `references/slide-deck.md`
 
 ### Research & Learning
-14. **Feature explainer** — TL;DR box, collapsible steps, tabbed code snippets, FAQ
-15. **Concept explainer** — Live interactive demo, comparison table, hover-linked glossary
+14. **Feature explainer** — TL;DR box, collapsible steps, tabbed code snippets, FAQ. Deep-dive: `references/research-feature-explainer.md`
+15. **Concept explainer** — Live interactive demo, comparison table, hover-linked glossary. Deep-dive: `references/research-concept-explainer.md`
 
 ### Reports
-16. **Weekly status** — Shipped/slipped, small chart, formatted for quick scanning
-17. **Incident timeline** — Minute-by-minute timeline, log excerpts, follow-up checklist
+16. **Weekly status** — Shipped/slipped, small chart, formatted for quick scanning. Deep-dive: `references/status-report.md`
+17. **Incident timeline** — Minute-by-minute timeline, log excerpts, follow-up checklist. Deep-dive: `references/incident-report.md`
 
 ### Custom Editors
-18. **Ticket triage board** — Drag tickets across columns, export ordering as markdown
-19. **Feature flag editor** — Toggles grouped by area, dependency warnings, copy-diff button
-20. **Prompt tuner** — Editable template with variable slots, live re-rendering sample inputs
+18. **Ticket triage board** — Drag tickets across columns, export ordering as markdown. Deep-dive: `references/editor-triage-board.md`
+19. **Feature flag editor** — Toggles grouped by area, dependency warnings, copy-diff button. Deep-dive: `references/editor-feature-flags.md`
+20. **Prompt tuner** — Editable template with variable slots, live re-rendering sample inputs. Deep-dive: `references/editor-prompt-tuner.md`
 
 ## When NOT to Use HTML
 
@@ -392,7 +392,8 @@ All twenty patterns, their use cases, and implementation details are documented 
 ## Workflow
 
 1. Identify which pattern(s) match the user's request
-2. Read `references/patterns-catalog.md` for the detailed implementation guide of that pattern
-3. Produce a single self-contained `.html` file using the design system above
-4. Save it to the project's `tmp/` directory (or a path the user specifies)
-5. Tell the user to open it in their browser
+2. Read `references/patterns-catalog.md` for the implementation summary of that pattern
+3. If the catalog entry points to a deep-dive file (e.g. `references/exploration-visual-designs.md`), read that too — it has the full archetype catalog, motion primitives, and edge cases
+4. Produce a single self-contained `.html` file using the design system above
+5. Save it to the project's `tmp/` directory (or a path the user specifies)
+6. Tell the user to open it in their browser

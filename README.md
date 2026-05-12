@@ -29,7 +29,7 @@ Every artifact uses a consistent visual language:
 - **Borders**: 1.5px width (never 1px), border-based separation with minimal shadows
 - **Components**: cards, code blocks, collapsible sections, tabs, timelines, chips, pills, callout boxes
 
-The full design system specification lives in `SKILL.md`, with detailed implementation guides in `references/patterns-catalog.md`.
+The full design system specification lives in `SKILL.md`. `references/patterns-catalog.md` is the 20-pattern index with short summaries; each pattern also has a per-pattern deep-dive in `references/<pattern-name>.md` capturing every CSS rule, HTML scaffold, JS handler, and design rationale needed to actually build that artifact.
 
 ## Installation
 
@@ -92,15 +92,41 @@ Once installed, the skill activates automatically when Claude detects an opportu
 ```
 letterpress/
 ├── .claude-plugin/
-│   └── marketplace.json          # Plugin marketplace config
+│   └── marketplace.json                  # Plugin marketplace config
 ├── skills/
 │   └── letterpress/
-│       ├── SKILL.md              # Skill instructions + design system
+│       ├── SKILL.md                      # Skill instructions + design system
 │       └── references/
-│           └── patterns-catalog.md  # 20 pattern implementation guides
-├── README.md                     # This file
-└── LICENSE                       # Apache 2.0
+│           ├── patterns-catalog.md       # 20-pattern index — short summaries + pointers
+│           │
+│           # — Per-pattern deep-dives (one per pattern, ~450-800 lines each) —
+│           ├── exploration-code-approaches.md     # P1  · three-column approach grid
+│           ├── exploration-visual-designs.md      # P2  · archetypal variant exploration
+│           ├── implementation-plan.md             # P3  · handoff plan with timeline + risks
+│           ├── code-review-pr.md                  # P4  · annotated PR diff with margin notes
+│           ├── pr-writeup.md                      # P5  · zero-JS PR writeup for reviewers
+│           ├── code-understanding.md              # P6  · module map with hot-path SVG
+│           ├── design-system.md                   # P7  · living token reference
+│           ├── component-variants.md              # P8  · live-tunable variant matrix
+│           ├── prototype-animation.md             # P9  · animation sandbox with sliders
+│           ├── prototype-interaction.md           # P10 · drag-to-reorder prototype
+│           ├── svg-illustrations.md               # P11 · figure-sheet SVG conventions
+│           ├── flowchart-diagram.md               # P12 · click-driven SVG flowchart
+│           ├── slide-deck.md                      # P13 · scroll-snap slide deck
+│           ├── research-feature-explainer.md      # P14 · feature explainer with tabs
+│           ├── research-concept-explainer.md      # P15 · interactive concept demo
+│           ├── status-report.md                   # P16 · weekly status with bar chart
+│           ├── incident-report.md                 # P17 · post-mortem timeline
+│           ├── editor-triage-board.md             # P18 · draggable kanban + markdown export
+│           ├── editor-feature-flags.md            # P19 · flag editor with diff export
+│           └── editor-prompt-tuner.md             # P20 · live prompt tuner with slot pills
+├── README.md                             # This file
+└── LICENSE                               # Apache 2.0
 ```
+
+## Acknowledgements
+
+The 20 patterns and their canonical implementations are derived from Thariq Shihipar's [HTML Effectiveness series](https://thariqs.github.io/html-effectiveness/) — a set of reference pages exploring what HTML artifacts can do that markdown can't. Each per-pattern deep-dive captures every CSS rule, HTML scaffold, JS handler, and design decision from the corresponding source page so the skill can reproduce the same quality of output.
 
 ## License
 
